@@ -6,12 +6,7 @@
       "url": "https://github.com/SamLizzie30/onavital_fw_releases/raw/refs/heads/main/DEV_Onavital_core-4.0.0.sfb"
     },
     {
-      "version": "core-4.1.0",
-      "md5sum": "f3b69d49a418875dd799cf14b5b21e53",
-      "url": "https://github.com/SamLizzie30/onavital_fw_releases/raw/refs/heads/main/Onavital_core4_1_0_dev1.sfb"
-    },
-    {
-      "version": "core-4.2.0",
+      "version": "core-4.1.0dev1",
       "md5sum": "f3b69d49a418875dd799cf14b5b21e53",
       "url": "https://github.com/SamLizzie30/onavital_fw_releases/raw/refs/heads/main/Onavital_core4_1_0_dev1.sfb"
     }
